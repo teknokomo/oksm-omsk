@@ -1,0 +1,188 @@
+# Реестр 20 направлений реновации метапроекта «Омск — столица мира»
+# Источник структуры: презентация 3.0, разделы 3–22 (раздел 2 «Глобальная реновация» — рамочный).
+# Владельцы/KPI/статусы — черновые (TBD/draft) до согласования с пользователем/экспертами.
+schema_version: 1
+profile_id: omsk-mea
+updated_at: "2026-12-27"
+source: "omsk-stolica-mira/data/versions/3.0 (презентация 3.0, разделы 3–22)"
+directions:
+  - canonical_id: omsk:direction:upravlenie
+    code: upravlenie
+    name: "Реновация управления (включая Общественный КиберГосплан)"
+    presentation_section: 3
+    owner: TBD
+    status: draft
+    kpi: []
+    source_ref: "presentation-3.0#section-3"
+    notes: ""
+  - canonical_id: omsk:direction:informatsionnaya
+    code: informatsionnaya
+    name: "Информационная реновация"
+    presentation_section: 4
+    owner: TBD
+    status: draft
+    kpi: []
+    source_ref: "presentation-3.0#section-4"
+    notes: ""
+  - canonical_id: omsk:direction:tsifrovizatsiya
+    code: tsifrovizatsiya
+    name: "Реновация цифровизации"
+    presentation_section: 5
+    owner: TBD
+    status: draft
+    kpi: []
+    source_ref: "presentation-3.0#section-5"
+    notes: ""
+  - canonical_id: omsk:direction:sotsialnaya
+    code: sotsialnaya
+    name: "Социальная реновация"
+    presentation_section: 6
+    owner: TBD
+    status: draft
+    kpi: []
+    source_ref: "presentation-3.0#section-6"
+    notes: ""
+  - canonical_id: omsk:direction:ekologicheskaya
+    code: ekologicheskaya
+    name: "Экологическая реновация"
+    presentation_section: 7
+    owner: TBD
+    status: draft
+    kpi: []
+    source_ref: "presentation-3.0#section-7"
+    notes: ""
+  - canonical_id: omsk:direction:bezopasnost
+    code: bezopasnost
+    name: "Реновация безопасности"
+    presentation_section: 8
+    owner: TBD
+    status: draft
+    kpi: []
+    source_ref: "presentation-3.0#section-8"
+    notes: ""
+  - canonical_id: omsk:direction:nauka
+    code: nauka
+    name: "Реновация науки"
+    presentation_section: 9
+    owner: TBD
+    status: draft
+    kpi: []
+    source_ref: "presentation-3.0#section-9"
+    notes: ""
+  - canonical_id: omsk:direction:obrazovanie
+    code: obrazovanie
+    name: "Реновация образования"
+    presentation_section: 10
+    owner: TBD
+    status: draft
+    kpi: []
+    source_ref: "presentation-3.0#section-10"
+    notes: ""
+  - canonical_id: omsk:direction:meditsina
+    code: meditsina
+    name: "Реновация медицины"
+    presentation_section: 11
+    owner: TBD
+    status: draft
+    kpi: []
+    source_ref: "presentation-3.0#section-11"
+    notes: ""
+  - canonical_id: omsk:direction:kultura
+    code: kultura
+    name: "Реновация культуры"
+    presentation_section: 12
+    owner: TBD
+    status: draft
+    kpi: []
+    source_ref: "presentation-3.0#section-12"
+    notes: ""
+  - canonical_id: omsk:direction:ekonomicheskaya
+    code: ekonomicheskaya
+    name: "Экономическая реновация"
+    presentation_section: 13
+    owner: TBD
+    status: draft
+    kpi: []
+    source_ref: "presentation-3.0#section-13"
+    notes: ""
+  - canonical_id: omsk:direction:promyshlennost
+    code: promyshlennost
+    name: "Реновация промышленности"
+    presentation_section: 14
+    owner: TBD
+    status: draft
+    kpi: []
+    source_ref: "presentation-3.0#section-14"
+    notes: ""
+  - canonical_id: omsk:direction:selskoe_hozyaystvo
+    code: selskoe_hozyaystvo
+    name: "Реновация сельского хозяйства"
+    presentation_section: 15
+    owner: TBD
+    status: draft
+    kpi: []
+    source_ref: "presentation-3.0#section-15"
+    notes: ""
+  - canonical_id: omsk:direction:stroitelnaya
+    code: stroitelnaya
+    name: "Строительная реновация"
+    presentation_section: 16
+    owner: TBD
+    status: draft
+    kpi: []
+    source_ref: "presentation-3.0#section-16"
+    notes: ""
+  - canonical_id: omsk:direction:zhkh
+    code: zhkh
+    name: "Жилищно-коммунальная реновация"
+    presentation_section: 17
+    owner: TBD
+    status: draft
+    kpi: []
+    source_ref: "presentation-3.0#section-17"
+    notes: ""
+  - canonical_id: omsk:direction:energetika
+    code: energetika
+    name: "Реновация энергетики"
+    presentation_section: 18
+    owner: TBD
+    status: draft
+    kpi: []
+    source_ref: "presentation-3.0#section-18"
+    notes: ""
+  - canonical_id: omsk:direction:territorialnaya
+    code: territorialnaya
+    name: "Территориальная реновация"
+    presentation_section: 19
+    owner: TBD
+    status: draft
+    kpi: []
+    source_ref: "presentation-3.0#section-19"
+    notes: ""
+  - canonical_id: omsk:direction:transportnaya
+    code: transportnaya
+    name: "Транспортная реновация"
+    presentation_section: 20
+    owner: TBD
+    status: draft
+    kpi: []
+    source_ref: "presentation-3.0#section-20"
+    notes: ""
+  - canonical_id: omsk:direction:sport
+    code: sport
+    name: "Реновация спорта"
+    presentation_section: 21
+    owner: TBD
+    status: draft
+    kpi: []
+    source_ref: "presentation-3.0#section-21"
+    notes: ""
+  - canonical_id: omsk:direction:turizm
+    code: turizm
+    name: "Реновация туризма"
+    presentation_section: 22
+    owner: TBD
+    status: draft
+    kpi: []
+    source_ref: "presentation-3.0#section-22"
+    notes: ""

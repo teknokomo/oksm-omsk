@@ -1,0 +1,21 @@
+# Минимальный реестр организаций (по открытым данным презентации 3.0 / проекта).
+# Персональные данные и контакты не включаются; владельцы направлений — TBD до согласования.
+schema_version: 1
+profile_id: omsk-mea
+updated_at: "2026-12-27"
+organisations:
+  - canonical_id: omsk:org:sovetskie-roboty
+    name: 'Производственный кооператив «Советские роботы»'
+    role: "Разработчик проекта (по презентации 3.0)"
+    status: draft
+    source_ref: "presentation-3.0#section-1"
+  - canonical_id: omsk:org:omsk-regional-council
+    name: 'Региональная общественная организация развития компетенций «Омский Региональный Совет Трудящихся»'
+    role: "Разработчик проекта (по презентации 3.0)"
+    status: draft
+    source_ref: "presentation-3.0#section-1"
+  - canonical_id: omsk:org:omsk-konsensus
+    name: 'Сообщество «Омский консенсус»'
+    role: "Площадка публикации рабочих материалов метапроекта"
+    status: draft
+    source_ref: "omsk-konsensus/README.md"

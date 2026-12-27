@@ -1,0 +1,144 @@
+# Реестр стандартов и нормативов профиля OMSK-MEA.
+# status: referenced — используем как ориентир; verify — редакция/применимость требуют проверки по первоисточникам.
+schema_version: 1
+profile_id: omsk-mea
+updated_at: "2026-12-27"
+standards:
+  - id: ISO-IEC-IEEE-15288
+    name: "ISO/IEC/IEEE 15288:2023 Systems and software engineering — System life cycle processes"
+    edition: "2023"
+    role: "Процессный каркас жизненного цикла систем"
+    status: referenced
+    source_ref: "gemini-report.md; chatgpt-report.md (2026-12-27)"
+  - id: GOST-R-57193-2025
+    name: "ГОСТ Р 57193-2025 Системная и программная инженерия. Процессы жизненного цикла систем"
+    edition: "2025"
+    role: "Российский аналог/гармонизация ISO/IEC/IEEE 15288"
+    status: verify
+    source_ref: "gemini-report.md; chatgpt-report.md"
+  - id: ISO-IEC-IEEE-21839
+    name: "ISO/IEC/IEEE 21839 Systems of systems (SoS) considerations in life cycle stages"
+    edition: "verify"
+    role: "Характеристики SoS на этапах жизненного цикла"
+    status: verify
+    source_ref: "gemini-report.md"
+  - id: ISO-IEC-IEEE-21841
+    name: "ISO/IEC/IEEE 21841 Taxonomy of systems of systems"
+    edition: "verify"
+    role: "Таксономия SoS"
+    status: verify
+    source_ref: "gemini-report.md"
+  - id: ISO-371xx
+    name: "ISO 371xx (устойчивые и умные города/сообщества)"
+    edition: "verify"
+    role: "Городские outcomes/governance, показатели устойчивости"
+    status: verify
+    source_ref: "chatgpt-report.md; gemini-report.md"
+  - id: ISO-19650
+    name: "ISO 19650 (информационный менеджмент BIM, CDE)"
+    edition: "verify (включая 19650-6:2025)"
+    role: "BIM information management, CDE, BEP"
+    status: verify
+    source_ref: "chatgpt-report.md; gemini-report.md"
+  - id: ISO-16739-1-2024
+    name: "ISO 16739-1:2024 IFC 4.3"
+    edition: "2024"
+    role: "Открытый обмен данными BIM (включая инфраструктуру)"
+    status: referenced
+    source_ref: "chatgpt-report.md; gemini-report.md"
+  - id: ISO-7817-1-2024
+    name: "ISO 7817-1:2024 LOIN (уровень информационной потребности)"
+    edition: "2024"
+    role: "Уровни детализации/информационной потребности BIM"
+    status: verify
+    source_ref: "gemini-report.md"
+  - id: ISO-19152-LADM
+    name: "ISO 19152 LADM Edition II"
+    edition: "verify"
+    role: "Земельное администрирование, права/участки"
+    status: verify
+    source_ref: "gemini-report.md; chatgpt-report.md"
+  - id: IEC-81346
+    name: "IEC/ISO 81346 (reference designation; части 1,2,10,12,14)"
+    edition: "verify"
+    role: "Многоосевое обозначение объектов (=, -, +, %)"
+    status: verify
+    source_ref: "gemini-report.md; chatgpt-report.md"
+  - id: IEC-63278-AAS
+    name: "IEC 63278 Asset Administration Shell (AAS) / IDTA"
+    edition: "verify (Release 26-01 / v3.1.x)"
+    role: "Цифровой паспорт и operational twin актива"
+    status: verify
+    source_ref: "chatgpt-report.md; gemini-report.md"
+  - id: ISO-10303-242
+    name: "ISO 10303-242 (STEP AP242) Ed. 4"
+    edition: "2025 (проверить)"
+    role: "Нейтральный обмен CAD/MBD/PLM"
+    status: verify
+    source_ref: "gemini-report.md; chatgpt-report.md"
+  - id: ISO-23952-QIF
+    name: "ISO 23952:2020 QIF 3.0"
+    edition: "2020"
+    role: "Метрология, inspection plans/results"
+    status: verify
+    source_ref: "gemini-report.md; chatgpt-report.md"
+  - id: ISO-29481-1-2025
+    name: "ISO 29481-1:2025 IDM (information delivery manual)"
+    edition: "2025 (проверить)"
+    role: "Описание exchange use case и требований к обмену"
+    status: verify
+    source_ref: "chatgpt-report.md"
+  - id: ISO-21500-21502
+    name: "ISO 21500 / ISO 21502 (управление проектами/программами)"
+    edition: "verify"
+    role: "Контекст портфеля/программ/проектов"
+    status: verify
+    source_ref: "chatgpt-report.md"
+  - id: FMI-3.0-SSP-2.0
+    name: "FMI 3.0 / SSP 2.0"
+    edition: "3.0 / 2.0"
+    role: "Обмен моделями и композиция симуляций"
+    status: referenced
+    source_ref: "gemini-report.md; chatgpt-report.md"
+  - id: OGC-CityGML-3.0
+    name: "OGC CityGML 3.0 / CityJSON"
+    edition: "3.0"
+    role: "Городская 3D-модель/территория"
+    status: referenced
+    source_ref: "gemini-report.md; chatgpt-report.md"
+  - id: OGC-3DTiles-1.1
+    name: "OGC 3D Tiles 1.1 / glTF 2.0"
+    edition: "1.1 / 2.0"
+    role: "Потоковая 3D-визуализация/цифровой двойник"
+    status: referenced
+    source_ref: "gemini-report.md; chatgpt-report.md"
+  - id: GOST-R-10.00.00-ESIM
+    name: "ГОСТ Р 10.00.00.xx Единая система информационного моделирования (ЕСИМ)"
+    edition: "verify"
+    role: "Российские правила информационного моделирования"
+    status: verify
+    source_ref: "gemini-report.md; chatgpt-report.md"
+  - id: GOST-R-10.0.02-2019
+    name: "ГОСТ Р 10.0.02-2019 Базовые классы IFC"
+    edition: "2019"
+    role: "Российская гармонизация IFC"
+    status: verify
+    source_ref: "chatgpt-report.md; gemini-report.md"
+  - id: RF-GOV-DECREE-614
+    name: "Постановление Правительства РФ № 614 от 17.05.2024 (информационная модель ОКС)"
+    edition: "2024"
+    role: "Российские требования к информационной модели объекта капитального строительства"
+    status: verify
+    source_ref: "chatgpt-report.md"
+  - id: GOST-R-57700.37-2021
+    name: "ГОСТ Р 57700.37-2021 (цифровые двойники изделий)"
+    edition: "2021"
+    role: "Применимость к объектам/оборудованию — проверить"
+    status: verify
+    source_ref: "gemini-report.md"
+  - id: KSI-SPDS
+    name: "КСИ / СПДС (российские классификаторы и оформление документации)"
+    edition: "verify"
+    role: "Российский нормативный/экспертный слой; маппинг ISO 81346 ↔ КСИ"
+    status: verify
+    source_ref: "chatgpt-report.md; gemini-report.md"

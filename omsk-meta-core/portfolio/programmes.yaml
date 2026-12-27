@@ -1,0 +1,105 @@
+# Черновой реестр крупных проектов/мегапроектов «Омск — столица мира» (L2).
+# Ссылки directions проверяются валидатором; владельцы/сроки/бюджеты — TBD до согласования.
+schema_version: 1
+profile_id: omsk-mea
+updated_at: "2026-12-27"
+source: "исследования 27.12.2026 + презентация 3.0; состав уточняется"
+programmes:
+  - canonical_id: omsk:programme:omskoe_more
+    name: "Омское море (водохранилище)"
+    status: draft
+    owner: TBD
+    directions: [omsk:direction:territorialnaya, omsk:direction:ekologicheskaya, omsk:direction:stroitelnaya, omsk:direction:energetika]
+    source_ref: "research/2026-12-27-metropolis-documentation-methodology/prompt.md"
+    notes: "Первый пилотный вертикальный срез"
+  - canonical_id: omsk:programme:set_kanalov
+    name: "Сеть каналов"
+    status: draft
+    owner: TBD
+    directions: [omsk:direction:territorialnaya, omsk:direction:ekologicheskaya, omsk:direction:stroitelnaya, omsk:direction:transportnaya]
+    source_ref: "research/2026-12-27-metropolis-documentation-methodology/prompt.md"
+    notes: "Связан с «Омским морем» и терраполисами"
+  - canonical_id: omsk:programme:terrapolises
+    name: "Терраполисы"
+    status: draft
+    owner: TBD
+    directions: [omsk:direction:territorialnaya, omsk:direction:stroitelnaya, omsk:direction:zhkh, omsk:direction:ekologicheskaya, omsk:direction:transportnaya]
+    source_ref: "research/2026-12-27-metropolis-documentation-methodology/prompt.md"
+    notes: ""
+  - canonical_id: omsk:programme:vselennaya
+    name: "Вселенная (проект территориального развития)"
+    status: draft
+    owner: TBD
+    directions: [omsk:direction:territorialnaya, omsk:direction:turizm, omsk:direction:stroitelnaya]
+    source_ref: "presentation-3.0#section-13"
+    notes: ""
+  - canonical_id: omsk:programme:mezhdunarodnyy_poyas
+    name: "Международный пояс (проект территориального развития)"
+    status: draft
+    owner: TBD
+    directions: [omsk:direction:territorialnaya, omsk:direction:transportnaya, omsk:direction:turizm, omsk:direction:ekonomicheskaya]
+    source_ref: "presentation-3.0#section-13"
+    notes: ""
+  - canonical_id: omsk:programme:vodnyy_khab
+    name: "Омский водный хаб"
+    status: draft
+    owner: TBD
+    directions: [omsk:direction:transportnaya, omsk:direction:ekonomicheskaya, omsk:direction:territorialnaya]
+    source_ref: "presentation-3.0#section-20"
+    notes: ""
+  - canonical_id: omsk:programme:vozdushnyy_khab
+    name: "Омский воздушный хаб"
+    status: draft
+    owner: TBD
+    directions: [omsk:direction:transportnaya, omsk:direction:ekonomicheskaya]
+    source_ref: "presentation-3.0#section-20"
+    notes: ""
+  - canonical_id: omsk:programme:logisticheskiy_khab
+    name: "Международный транспортно-логистический хаб"
+    status: draft
+    owner: TBD
+    directions: [omsk:direction:transportnaya, omsk:direction:ekonomicheskaya, omsk:direction:promyshlennost]
+    source_ref: "presentation-3.0#section-13"
+    notes: ""
+  - canonical_id: omsk:programme:kinoproizvodstvo
+    name: "Кинопроизводственный комплекс"
+    status: draft
+    owner: TBD
+    directions: [omsk:direction:kultura, omsk:direction:promyshlennost, omsk:direction:obrazovanie, omsk:direction:turizm]
+    source_ref: "presentation-3.0#section-14"
+    notes: ""
+  - canonical_id: omsk:programme:omskoe_izobilie
+    name: "Омское изобилие"
+    status: draft
+    owner: TBD
+    directions: [omsk:direction:selskoe_hozyaystvo, omsk:direction:ekonomicheskaya, omsk:direction:nauka]
+    source_ref: "presentation-3.0#section-15"
+    notes: ""
+  - canonical_id: omsk:programme:tsentr_sovmestnogo_stroitelstva
+    name: "Центр совместного строительства"
+    status: draft
+    owner: TBD
+    directions: [omsk:direction:stroitelnaya, omsk:direction:promyshlennost, omsk:direction:zhkh]
+    source_ref: "presentation-3.0#section-16"
+    notes: ""
+  - canonical_id: omsk:programme:proizvodstvennye_klastery
+    name: "Высокоавтоматизированные производства и производственные кластеры"
+    status: draft
+    owner: TBD
+    directions: [omsk:direction:promyshlennost, omsk:direction:ekonomicheskaya, omsk:direction:nauka, omsk:direction:obrazovanie]
+    source_ref: "presentation-3.0#section-13"
+    notes: ""
+  - canonical_id: omsk:programme:megamashiny
+    name: "Мегамашины (стартовая — гигантский роторный экскаватор)"
+    status: draft
+    owner: TBD
+    directions: [omsk:direction:promyshlennost, omsk:direction:transportnaya, omsk:direction:territorialnaya, omsk:direction:nauka, omsk:direction:energetika]
+    source_ref: "omsk-stolica-mira/references/megamachines.md"
+    notes: "Инженерный профиль — docs/megamachine-engineering.md"
+  - canonical_id: omsk:programme:obshchestvennyy_kibergosplan
+    name: "Общественный КиберГосплан / Киберплан"
+    status: draft
+    owner: TBD
+    directions: [omsk:direction:upravlenie, omsk:direction:tsifrovizatsiya, omsk:direction:informatsionnaya, omsk:direction:ekonomicheskaya]
+    source_ref: "presentation-3.0#section-3"
+    notes: "На старте — read/analysis/proposal слой; платформа Universo Platformo"

@@ -1,0 +1,22 @@
+{
+  "project": "omsk-meta-core",
+  "name": "Реализация метапроекта «Омск — столица мира» по стандарту OKSM (ОКСМ)",
+  "status": "skeleton",
+  "updated_at": "2026-12-27",
+  "standard": "../../oksm",
+  "standard_version": "0.1.0",
+  "profile": "omsk-mea",
+  "profile_path": "../profiles/omsk",
+  "profile_version": "0.1.0",
+  "implementation_version": "0.1.0",
+  "paths": {
+    "portfolio": "portfolio/",
+    "registry": "registry/",
+    "ontology": "ontology/",
+    "requirements": "requirements/",
+    "architecture": "architecture/",
+    "decisions": "decisions/",
+    "generated": "generated/"
+  },
+  "note": "Скелет реализации; реальные владельцы, KPI, бюджеты, требования, ГИС/BIM/STEP-модели и baseline заполняются после согласования с пользователем и профильными экспертами. Version standard/profile фиксирует совместимость."
+}

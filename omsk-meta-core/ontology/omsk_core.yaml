@@ -1,0 +1,41 @@
+# Профиль онтологии OMSK-MEA: расширяет универсальное ядро OKSM / ОКСМ (oksm_core.yaml).
+# Здесь только омская специфика (namespace/доменные расширения), базовые типы — в ядре.
+profile_id: omsk-mea
+status: draft
+updated_at: "2026-12-27"
+namespace: omsk
+extends: "../../../oksm/schemas/linkml/oksm_core.yaml"
+canonical_id_pattern: "^omsk:[a-z][a-z0-9_-]*:[A-Za-z0-9._-]+$"
+default_kinds:
+  - direction
+  - programme
+  - system
+  - asset
+  - requirement
+  - organisation
+  - decision
+  - goal
+  - risk
+domain_extensions:
+  - name: sea_hydro
+    description: "Гидротехника, водохранилище, каналы, гидроузлы"
+    status: planned
+  - name: terrapolis
+    description: "Терраполисы, градостроительство, здания/сооружения"
+    status: planned
+  - name: energy_transport
+    description: "Энергетика, ЖКХ, транспорт"
+    status: planned
+  - name: megamachine
+    description: "Мегамашины и механизмы; инженерный профиль docs/megamachine-engineering.md"
+    status: planned
+  - name: cyberplan
+    description: "Социально-управленческий контур и интеграция Киберплана (без ПДн в открытом графе)"
+    status: planned
+relations_extension:
+  - "direction —governedBy→ organisation"
+  - "programme —partOf→ direction"
+  - "asset —locatedIn→ spatial_object"
+provenance:
+  provenance_status: source
+  provenance_source_ref: "https://github.com/teknokomo/oksm/blob/main/decisions/ADR-0001-standard-profile-implementation.md"

@@ -1,0 +1,396 @@
+[
+  {
+    "numbers": [
+      1,
+      13,
+      19,
+      69
+    ],
+    "title": "ISO/IEC/IEEE 15288:2023 - Systems and software engineering — System life cycle processes",
+    "url": "https://www.iso.org/standard/81702.html"
+  },
+  {
+    "numbers": [
+      2,
+      66
+    ],
+    "title": "National Digital Twin Programme (NDTP) principles - GOV.UK",
+    "url": "https://www.gov.uk/government/publications/what-a-digital-twin-is-and-how-you-can-contribute/national-digital-twin-programme-ndtp-principles"
+  },
+  {
+    "numbers": [
+      3,
+      17,
+      20
+    ],
+    "title": "ArchiMate® Certification – Exam Q&As – The Open Group",
+    "url": "https://help.opengroup.org/hc/en-us/articles/32115890396562-ArchiMate-Certification-Exam-Q-As"
+  },
+  {
+    "numbers": [
+      4,
+      15,
+      21
+    ],
+    "title": "About the OMG System Modeling Language Specification Version 2.0",
+    "url": "https://www.omg.org/spec/SysML"
+  },
+  {
+    "numbers": [
+      5,
+      44
+    ],
+    "title": "StrictDoc",
+    "url": "https://strictdoc-project.github.io/"
+  },
+  {
+    "numbers": [
+      6,
+      35
+    ],
+    "title": "GitHub - linkml/linkml: Linked Open Data Modeling Language · GitHub",
+    "url": "https://github.com/linkml/linkml"
+  },
+  {
+    "numbers": [
+      7,
+      47
+    ],
+    "title": "ladybug/README.md at main · LadybugDB/ladybug · GitHub",
+    "url": "https://github.com/LadybugDB/ladybug/blob/main/README.md"
+  },
+  {
+    "numbers": [
+      8,
+      68
+    ],
+    "title": "Industry Foundation Classes (IFC) - buildingSMART International",
+    "url": "https://www.buildingsmart.org/standards/bsi-standards/industry-foundation--classes/"
+  },
+  {
+    "numbers": [
+      9
+    ],
+    "title": "Download · QGIS",
+    "url": "https://qgis.org/download/?trk=public_post_comment-text"
+  },
+  {
+    "numbers": [
+      10,
+      37
+    ],
+    "title": "3D Tiles Specification",
+    "url": "https://docs.ogc.org/cs/22-025r4/22-025r4.html?swpmtx=78415a4ea7d36d033d0c2f7826be6fe6&swpmtxnonce=6b73bd11f3"
+  },
+  {
+    "numbers": [
+      11
+    ],
+    "title": "Functional Mock-up Interface Specification",
+    "url": "https://fmi-standard.org/docs/3.0/"
+  },
+  {
+    "numbers": [
+      12
+    ],
+    "title": "IEC 63278-1:2023 | IEC",
+    "url": "https://webstore.iec.ch/en/publication/65628?trk=public_post_comment-text"
+  },
+  {
+    "numbers": [
+      14
+    ],
+    "title": "ISO/IEC/IEEE 21839:2019 | IEC",
+    "url": "https://webstore.iec.ch/en/publication/65570"
+  },
+  {
+    "numbers": [
+      16
+    ],
+    "title": "About the Unified Architecture Framework Specification Version 1.2",
+    "url": "https://www.omg.org/spec/UAF/1.2/About-UAF/"
+  },
+  {
+    "numbers": [
+      18,
+      22
+    ],
+    "title": "Capella MBSE Tool - Arcadia",
+    "url": "https://mbse-capella.org/arcadia?trk=article-ssr-frontend-pulse_little-text-block"
+  },
+  {
+    "numbers": [
+      23
+    ],
+    "title": "Understanding the TOGAF® Standard – The Open Group",
+    "url": "https://help.opengroup.org/hc/en-us/articles/32726995273362-Understanding-the-TOGAF-Standard"
+  },
+  {
+    "numbers": [
+      24
+    ],
+    "title": "ISO 37123:2019 - Sustainable cities and communities — Indicators for resilient cities",
+    "url": "https://www.iso.org/standard/70428.html"
+  },
+  {
+    "numbers": [
+      25
+    ],
+    "title": "ISO/IEC 30146:2019 - Information technology — Smart city ICT indicators",
+    "url": "https://www.iso.org/standard/70302.html"
+  },
+  {
+    "numbers": [
+      26
+    ],
+    "title": "CityGML Standard – 3D Urban Data Model & Exchange Format",
+    "url": "https://www.ogc.org/standards/citygml/"
+  },
+  {
+    "numbers": [
+      27
+    ],
+    "title": "OGC LandInfra / InfraGML - Open Geospatial Consortium",
+    "url": "https://www.ogc.org/standards/infragml/"
+  },
+  {
+    "numbers": [
+      28
+    ],
+    "title": "ISO - Building information modelling (BIM)",
+    "url": "https://committee.iso.org/sectors/building-construction/building-information-modelling"
+  },
+  {
+    "numbers": [
+      29,
+      40,
+      67
+    ],
+    "title": "ISO 29481-1:2025 - Building information models — Information delivery manual — Part 1: Methodology and format",
+    "url": "https://www.iso.org/standard/88515.html"
+  },
+  {
+    "numbers": [
+      30
+    ],
+    "title": "BIM Collaboration Format (BCF) - buildingSMART Technical",
+    "url": "https://technical.buildingsmart.org/standards/bcf//"
+  },
+  {
+    "numbers": [
+      31
+    ],
+    "title": "ISO 7817-1:2024 - Building information modelling — Level of information need — Part 1: Concepts and principles",
+    "url": "https://www.iso.org/standard/82914.html"
+  },
+  {
+    "numbers": [
+      32
+    ],
+    "title": "ISO 19152-1:2024 - Geographic information — Land Administration Domain Model (LADM) — Part 1: Generic conceptual model",
+    "url": "https://www.iso.org/standard/81263.html"
+  },
+  {
+    "numbers": [
+      33
+    ],
+    "title": "IEC 61970-301:2020+AMD1:2022 CSV | IEC",
+    "url": "https://webstore.iec.ch/en/publication/74467"
+  },
+  {
+    "numbers": [
+      34
+    ],
+    "title": "About – Transmodel",
+    "url": "https://transmodel-cen.eu/index.php/about/"
+  },
+  {
+    "numbers": [
+      36
+    ],
+    "title": "ISO 12006-3:2022 - Building construction — Organization of information about construction works — Part 3: Framework for object-oriented information",
+    "url": "https://www.iso.org/standard/74932.html"
+  },
+  {
+    "numbers": [
+      38
+    ],
+    "title": "Digital Twin (official) - GOV.UK",
+    "url": "https://www.gov.uk/government/publications/digital-twin-definition/digital-twin-official"
+  },
+  {
+    "numbers": [
+      39
+    ],
+    "title": "IEC 81346-1:2022 - Industrial systems, installations and equipment and industrial products — Structuring principles and reference designations — Part 1: Basic rules",
+    "url": "https://www.iso.org/standard/82229.html"
+  },
+  {
+    "numbers": [
+      41
+    ],
+    "title": "Building the foundations for better data sharing across the UK  – Government Digital Service",
+    "url": "https://gds.blog.gov.uk/2026/10/05/building-the-foundations-for-better-data-sharing-across-the-uk/"
+  },
+  {
+    "numbers": [
+      42
+    ],
+    "title": "Eclipse SysON | projects.eclipse.org",
+    "url": "https://projects.eclipse.org/projects/modeling.syson"
+  },
+  {
+    "numbers": [
+      43
+    ],
+    "title": "Modeling for Everyone | Gaphor",
+    "url": "https://gaphor.org/"
+  },
+  {
+    "numbers": [
+      45
+    ],
+    "title": "About the Requirements Interchange Format Specification Version 1.2",
+    "url": "https://www.omg.org/spec/ReqIF/1.2/About-ReqIF"
+  },
+  {
+    "numbers": [
+      46
+    ],
+    "title": "GitHub - IfcOpenShell/IfcOpenShell: Open source IFC library and geometry engine · GitHub",
+    "url": "https://github.com/ifcopenshell/ifcopenshell"
+  },
+  {
+    "numbers": [
+      48
+    ],
+    "title": "Frequently asked questions",
+    "url": "https://neo4j.com/faq/"
+  },
+  {
+    "numbers": [
+      49
+    ],
+    "title": "Apache Jena - Home",
+    "url": "https://jena.apache.org/"
+  },
+  {
+    "numbers": [
+      50
+    ],
+    "title": "Protégé",
+    "url": "https://protege.stanford.edu/"
+  },
+  {
+    "numbers": [
+      51
+    ],
+    "title": "openCypher · openCypher",
+    "url": "https://opencypher.org//"
+  },
+  {
+    "numbers": [
+      52
+    ],
+    "title": "SysML-v2-Release/sysml/src/examples/Vehicle Example/SysML v2 Spec Annex A SimpleVehicleModel.sysml at master · Systems-Modeling/SysML-v2-Release · GitHub",
+    "url": "https://github.com/Systems-Modeling/SysML-v2-Release/blob/master/sysml/src/examples/Vehicle%20Example/SysML%20v2%20Spec%20Annex%20A%20SimpleVehicleModel.sysml"
+  },
+  {
+    "numbers": [
+      53
+    ],
+    "title": "linkml documentation",
+    "url": "https://linkml.io/linkml/"
+  },
+  {
+    "numbers": [
+      54
+    ],
+    "title": "Crossrail: The Development of the BIM Environment | Major Projects Association",
+    "url": "https://majorprojects.org/resources/crossrail-development-bim-environment/"
+  },
+  {
+    "numbers": [
+      55
+    ],
+    "title": "Supply chain FAQs",
+    "url": "https://assets.hs2.org.uk/wp-content/uploads/2018/03/Supply-Chain-FAQ_2022-updated-Aug-22_v2025.pdf"
+  },
+  {
+    "numbers": [
+      56
+    ],
+    "title": "5 things to know about Virtual Singapore | Government Technology Agency of Singapore (GovTech Singapore)",
+    "url": "https://www.tech.gov.sg/technews/5-things-to-know-about-virtual-singapore/"
+  },
+  {
+    "numbers": [
+      57
+    ],
+    "title": "Helsinki 3D | City of Helsinki",
+    "url": "https://www.hel.fi/en/decision-making/information-on-helsinki/maps-and-geospatial-data/helsinki-3d"
+  },
+  {
+    "numbers": [
+      58
+    ],
+    "title": "Barcelona’s digital twin | Innovation | Barcelona City Council",
+    "url": "https://www.barcelona.cat/innovacio/en/barcelonas-digital-twin"
+  },
+  {
+    "numbers": [
+      59
+    ],
+    "title": "National Digital Twin Programme (NDTP) - GOV.UK",
+    "url": "https://www.gov.uk/government/collections/the-national-digital-twin-programme-ndtp"
+  },
+  {
+    "numbers": [
+      60
+    ],
+    "title": "NASA SYSTEMS MODELING HANDBOOK FOR SYSTEMS ENGINEERING | Standards",
+    "url": "https://standards.nasa.gov/standard/nasa/nasa-hdbk-1009"
+  },
+  {
+    "numbers": [
+      61
+    ],
+    "title": "Technology & Digital",
+    "url": "https://www.neom.com/en-us/our-business/sectors/technology-and-digital"
+  },
+  {
+    "numbers": [
+      62
+    ],
+    "title": "Постановление Правительства Российской Федерации от 17.05.2024 N 614 \"Об утверждении Правил формирования и ведения информационной модели объекта капитального строительства, состава сведений, документов и материалов, включаемых в информационную модель объекта капитального строительства и представляемых в форме электронных документов, и требований к форматам указанных электронных документов\" | ГАРАНТ",
+    "url": "https://base.garant.ru/409038854/"
+  },
+  {
+    "numbers": [
+      63
+    ],
+    "title": "ГОСТ Р 10.00.00.00-2023 Единая система информационного моделирования. Основные положения — Росстандарт",
+    "url": "https://protect.gost.ru/gost/details/530613f1-d920-43d0-8ed3-10cca20282e1"
+  },
+  {
+    "numbers": [
+      64
+    ],
+    "title": "ГОСТ Р 10.0.02-2019 Система стандартов информационного моделирования зданий и сооружений. Отраслевые базовые классы (IFC) для обмена и управления данными об объектах строительства. Часть 1. Схема данных — Росстандарт",
+    "url": "https://protect.gost.ru/gost/details/0ce6f9d3-be0c-45d5-b8c3-e0c3da631509"
+  },
+  {
+    "numbers": [
+      65
+    ],
+    "title": "СТРОИТЕЛЬСТВО \\ КонсультантПлюс",
+    "url": "https://www.consultant.ru/document/cons_doc_LAW_361165/83f29bc428d9eb0f0574e6b8a70b2015c1a2ddfe/"
+  },
+  {
+    "numbers": [
+      70
+    ],
+    "title": "Crossrail – A Case Study in BIM",
+    "url": "https://ethz.ch/content/dam/ethz/special-interest/baug/igt/cantieni-dam/documents/colloquia/2016/12/May_EtAl_Bericht_2016.pdf"
+  }
+]

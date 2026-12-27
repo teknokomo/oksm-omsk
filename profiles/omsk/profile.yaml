@@ -1,0 +1,28 @@
+profile_id: omsk-mea
+name: "OMSK-MEA — профиль стандарта OKSM для метапроекта «Омск — столица мира»"
+version: 0.1.0
+standard: ">=0.1.0 <1.0.0"
+territory: "Омск и Омская область, Российская Федерация"
+language: ru
+status: draft
+updated_at: "2026-12-27"
+implementation: "../../omsk-meta-core"
+directions_registry: "../../omsk-meta-core/portfolio/directions.yaml"
+expected_directions_count: 20
+programmes_registry: "../../omsk-meta-core/portfolio/programmes.yaml"
+compliance: "compliance-ru.md"
+platforms:
+  - "Universo Platformo / Киберплан (оркестрация/анализ/поддержка решений)"
+domain_packs:
+  - sea_hydro
+  - terrapolis
+  - energy_transport
+  - megamachine
+  - cyberplan
+pilots:
+  - "Территория → Омское море → гидросистема → мегамашина"
+  - "Энергетика ↔ ЖКХ ↔ транспорт"
+  - "Киберплан ↔ портфель/программы ↔ общественные учреждения"
+provenance:
+  provenance_status: source
+  provenance_source_ref: "research/2026-12-27-metropolis-documentation-methodology/synthesis.md"
