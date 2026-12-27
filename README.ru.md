@@ -1,23 +1,38 @@
+🇬🇧 [English](README.md) | 🇷🇺 **Русский**
+
+[![Version](https://img.shields.io/badge/version-0.1.0-blue)](omsk-meta-core/VERSION)
+[![License: Omsk Open License](https://img.shields.io/badge/license-Omsk%20Open%20License-green)](LICENSE.md)
+
+![Технокомо — 73-й Меридиан](docs/assets/teknokomo-om73-ru.jpg)
+
+## Разработчики
+
+Разработано [Вселенская Гвардия (Текнокомо)](https://universo.pro/). Автор Владимир Левадный.
+
+Сделано при поддержке [Консорциума «73-й Меридиан»](https://om73.ru).
+
 # ОКСМ-Омск — профиль OMSK-MEA и эталонная реализация
 
 **OKSM-OMSK — OMSK-MEA profile and reference implementation**
 
-Статус: **0.1.0 (draft, 27.12.2026)**.
+Статус: **0.1.0 (draft)**.
 
 В этом репозитории ведётся омская работа по стандарту **OKSM / ОКСМ** ([`teknokomo/oksm`](https://github.com/teknokomo/oksm)):
 
 - **`profiles/omsk/`** — профиль **OMSK-MEA** стандарта OKSM: Омск и Омская область, 20 направлений реновации, российский нормативный слой, пилотные срезы, привязка к Киберплану/Universo Platformo.
 - **`omsk-meta-core/`** — эталонная реализация метапроекта «Омск — столица мира» (скелет v0.1.0): 20 направлений, реестр программ, реестры стандартов/организаций, профиль онтологии, ADR.
+- **`omsk-meta-core/experimental/eep-001-ieo/`** — запланированный ненормативный пилот экспериментального паттерна OKSM EEP-001 (Interpretation and Evidence Overlay / слой трактовок и доказательств) для OMSK-MEA; не входит в conformance профиля.
 
-Универсальное, не зависящее от территории ядро стандарта живёт отдельно в [`teknokomo/oksm`](https://github.com/teknokomo/oksm) (локально рядом: `../oksm/`). Правило: **омская специфика не попадает в универсальное ядро** — она находится здесь и ссылается на ядро. Материалы исследований, транскрипты и сырые отчёты глубоких исследований **в этом репозитории не хранятся**; по умолчанию они лежат в локальном рабочем пространстве Universe Medio (`universo-medio/docs/research/`).
+Универсальное, не зависящее от территории ядро стандарта живёт отдельно в [`teknokomo/oksm`](https://github.com/teknokomo/oksm). Правило: **омская специфика не попадает в универсальное ядро** — она находится здесь и ссылается на ядро.
 
 ## Структура репозитория
 
 ```text
 oksm-omsk/
-├── README.md, README.ru.md, AGENTS.md
+├── README.md, README.ru.md, AGENTS.md, CLAUDE.md, LICENSE.md, LICENSE-RU.md
+├── docs/assets/             # баннеры README репозитория
 ├── profiles/omsk/           # профиль OMSK-MEA (profile.yaml, README, compliance-ru.md)
-└── omsk-meta-core/          # эталонная реализация (портфель, реестры, онтология, ADR, тесты)
+└── omsk-meta-core/          # эталонная реализация (портфель, реестры, онтология, ADR, тесты, план экспериментального пилота)
 ```
 
 ## Быстрый старт
@@ -44,6 +59,7 @@ python3 -m unittest discover -s tests -v
 - Стандарт OKSM (универсальное ядро): [`teknokomo/oksm`](https://github.com/teknokomo/oksm) — [`README.ru.md`](https://github.com/teknokomo/oksm/blob/main/README.ru.md) / [`README.md`](https://github.com/teknokomo/oksm/blob/main/README.md)
 - Профиль OMSK-MEA: [`profiles/omsk/README.md`](profiles/omsk/README.md)
 - Эталонная реализация: [`omsk-meta-core/README.md`](omsk-meta-core/README.md)
-- Материалы исследований (вне этого репозитория): локальное рабочее пространство Universe Medio, `docs/research/`
-- Правила для агентов в репозитории: [`AGENTS.md`](AGENTS.md)
+- Запланированный экспериментальный пилот EEP-001 (ненормативно): [`omsk-meta-core/experimental/eep-001-ieo/README.md`](omsk-meta-core/experimental/eep-001-ieo/README.md)
+- Инструкции для агентов: [`AGENTS.md`](AGENTS.md) / [`CLAUDE.md`](CLAUDE.md)
+- Лицензия: [`LICENSE.md`](LICENSE.md) (English) / [`LICENSE-RU.md`](LICENSE-RU.md) (русский)
 - English README: [`README.md`](README.md)

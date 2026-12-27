@@ -1,6 +1,6 @@
 # OMSK-MEA — профиль стандарта OKSM для метапроекта «Омск — столица мира»
 
-Статус: профиль стандарта **OKSM (ОКСМ)** v0.1.0, версия профиля `0.1.0` (draft, 27.12.2026). Совместим с ядром `>=0.1.0 <1.0.0`. Репозиторий стандарта: [`teknokomo/oksm`](https://github.com/teknokomo/oksm) (локально `../oksm/`).
+Статус: профиль стандарта **OKSM (ОКСМ)** v0.1.0, версия профиля `0.1.0` (draft, 27.12.2026). Совместим с ядром `>=0.1.0 <1.0.0`. Репозиторий стандарта: [`teknokomo/oksm`](https://github.com/teknokomo/oksm).
 
 **OMSK-MEA** — это не отдельное универсальное ядро, а **профиль территории/метапроекта** поверх стандарта OKSM. Он добавляет организацию «Омска — столицы мира» и отсылает к эталонной реализации [`omsk-meta-core/`](../../omsk-meta-core/README.md) в этом же репозитории `oksm-omsk`.
 
@@ -36,7 +36,7 @@
   1. «Территория → Омское море → гидросистема → мегамашина»;
   2. «Энергетика ↔ ЖКХ ↔ транспорт»;
   3. «Киберплан ↔ портфель/программы ↔ общественные учреждения».
-- доменные пакеты: `sea_hydro`, `terrapolis`, `energy_transport`, `megamachine`, `cyberplan`; инженерный профиль мегамашин — [`docs/megamachine-engineering.md`](../../../universo-medio/docs/megamachine-engineering.md).
+- доменные пакеты: `sea_hydro`, `terrapolis`, `energy_transport`, `megamachine`, `cyberplan`; инженерный профиль мегамашин публикуется отдельно.
 - реализации/репозитории: `omsk-meta-core/` (ядро/портфель/реестры), в планах — `omsk-sea-hydro`, `omsk-terrapolis`, `omsk-energy-transport`, `omsk-megamachine`, `omsk-cyberplan`.
 
 ## Метаданные профиля
@@ -44,6 +44,8 @@
 - [`profile.yaml`](profile.yaml) — id `omsk-mea`, совместимость с ядром, ссылки на реализацию/реестры/пилоты.
 - [`compliance-ru.md`](compliance-ru.md) — российский нормативный контур и правила его отдельного ведения.
 
-## Основание
+## Экспериментальные расширения
 
-Исследования 27.12.2026 хранятся вне репозитория (в рабочем пространстве Universe Medio: `docs/research/2026-12-27-metropolis-documentation-methodology/`, синтез — `synthesis.md`). Универсальное ядро стандарта — [`teknokomo/oksm`](https://github.com/teknokomo/oksm).
+- **EEP-001 «Interpretation and Evidence Overlay» (слой трактовок и доказательств)** — экспериментальный паттерн OKSM (informative, не входит в conformance).
+- Запланирован 90-дневный пилот EEP-001 в OMSK-MEA: [план пилота](../../omsk-meta-core/experimental/eep-001-ieo/README.md), [ADR-0002](../../omsk-meta-core/decisions/ADR-0002-experimental-ieo-pilot.md).
+- Статус: `planned`; пилот не изменяет `profile.yaml`, реестры SoT и нормативные документы OKSM.

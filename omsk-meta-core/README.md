@@ -2,10 +2,9 @@
 
 Статус: скелет v0.1.0 (27.12.2026). Реализация профиля **OMSK-MEA** стандарта **OKSM / ОКСМ** ([Omsk Kiberplan Standard for Metaprojects](https://github.com/teknokomo/oksm)) v0.1.0 в репозитории [`teknokomo/oksm-omsk`](https://github.com/teknokomo/oksm-omsk).
 
-- Стандарт (универсальное ядро, отдельный репозиторий): [`OKSM / ОКСМ`](https://github.com/teknokomo/oksm) ([русский README](https://github.com/teknokomo/oksm/blob/main/README.ru.md); локально `../oksm/`)
+- Стандарт (универсальное ядро, отдельный репозиторий): [`OKSM / ОКСМ`](https://github.com/teknokomo/oksm) ([русский README](https://github.com/teknokomo/oksm/blob/main/README.ru.md))
 - Профиль OMSK-MEA: [`profiles/omsk/`](../profiles/omsk/README.md) (в этом репозитории)
-- Инженерный профиль мегамашин (рабочее пространство Universe Medio): [`docs/megamachine-engineering.md`](../../universo-medio/docs/megamachine-engineering.md)
-- Исследования 26–27.12.2026 (вне репозитория): локальное рабочее пространство Universe Medio, [`docs/research/2026-12-27-metropolis-documentation-methodology/`](../../universo-medio/docs/research/2026-12-27-metropolis-documentation-methodology/README.md)
+- Инженерный профиль мегамашин публикуется отдельно.
 
 ## Что уже есть
 
@@ -15,6 +14,8 @@
 - `registry/organisations.yaml` — минимальный реестр организаций (по открытым данным презентации/проекта).
 - `ontology/omsk_core.yaml` — профиль онтологии (расширяет `oksm_core.yaml`, namespace `omsk`).
 - `decisions/ADR-0001-initial-scope.md` — первоначальные решения по разделению стандарта/профиля/реализации и первому пилоту.
+- `decisions/ADR-0002-experimental-ieo-pilot.md` — решение запланировать 90-дневный пилот экспериментального паттерна OKSM EEP-001 (слой трактовок и доказательств) без изменения conformance.
+- `experimental/eep-001-ieo/README.md` — план пилота EEP-001: домен, шаблоны M1–M3, роли, этапы 90 дней, метрики и стоп-сигналы; статус `planned`, в conformance не входит.
 - Пустые контуры под требования (`requirements/`), архитектуру (`architecture/`), CI (`ci/`), инструменты (`tools/`), генерируемые артефакты (`generated/`) и доменные репозитории (`domains/`) — с README/правилами.
 
 ## Чего пока нет (следующие шаги)

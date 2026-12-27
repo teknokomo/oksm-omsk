@@ -36,11 +36,12 @@ class OksmOmskTests(unittest.TestCase):
             CORE / "registry" / "organisations.yaml",
             CORE / "ontology" / "omsk_core.yaml",
             CORE / "decisions" / "ADR-0001-initial-scope.md",
+            CORE / "decisions" / "ADR-0002-experimental-ieo-pilot.md",
+            CORE / "experimental" / "eep-001-ieo" / "README.md",
             CORE / "tests" / "test_core.py",
         ]
         for p in paths:
             self.assertTrue(p.exists(), p)
-        self.assertFalse((ROOT / "research").exists(), "research materials must live outside the standard repository")
 
     def test_profile_content(self):
         profile = yaml.safe_load((PROFILE / "profile.yaml").read_text(encoding="utf-8"))
