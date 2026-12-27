@@ -5,7 +5,7 @@
 - Стандарт (универсальное ядро, отдельный репозиторий): [`OKSM / ОКСМ`](https://github.com/teknokomo/oksm) ([русский README](https://github.com/teknokomo/oksm/blob/main/README.ru.md); локально `../oksm/`)
 - Профиль OMSK-MEA: [`profiles/omsk/`](../profiles/omsk/README.md) (в этом репозитории)
 - Инженерный профиль мегамашин (рабочее пространство Universe Medio): [`docs/megamachine-engineering.md`](../../universo-medio/docs/megamachine-engineering.md)
-- Исследования 26–27.12.2026: [`research/2026-12-27-metropolis-documentation-methodology/`](../research/2026-12-27-metropolis-documentation-methodology/README.md) (в этом репозитории)
+- Исследования 26–27.12.2026 (вне репозитория): локальное рабочее пространство Universe Medio, [`docs/research/2026-12-27-metropolis-documentation-methodology/`](../../universo-medio/docs/research/2026-12-27-metropolis-documentation-methodology/README.md)
 
 ## Что уже есть
 

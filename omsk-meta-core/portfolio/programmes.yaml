@@ -10,21 +10,21 @@ programmes:
     status: draft
     owner: TBD
     directions: [omsk:direction:territorialnaya, omsk:direction:ekologicheskaya, omsk:direction:stroitelnaya, omsk:direction:energetika]
-    source_ref: "research/2026-12-27-metropolis-documentation-methodology/prompt.md"
+    source_ref: "universo-medio/docs/research/2026-12-27-metropolis-documentation-methodology/prompt.md"
     notes: "Первый пилотный вертикальный срез"
   - canonical_id: omsk:programme:set_kanalov
     name: "Сеть каналов"
     status: draft
     owner: TBD
     directions: [omsk:direction:territorialnaya, omsk:direction:ekologicheskaya, omsk:direction:stroitelnaya, omsk:direction:transportnaya]
-    source_ref: "research/2026-12-27-metropolis-documentation-methodology/prompt.md"
+    source_ref: "universo-medio/docs/research/2026-12-27-metropolis-documentation-methodology/prompt.md"
     notes: "Связан с «Омским морем» и терраполисами"
   - canonical_id: omsk:programme:terrapolises
     name: "Терраполисы"
     status: draft
     owner: TBD
     directions: [omsk:direction:territorialnaya, omsk:direction:stroitelnaya, omsk:direction:zhkh, omsk:direction:ekologicheskaya, omsk:direction:transportnaya]
-    source_ref: "research/2026-12-27-metropolis-documentation-methodology/prompt.md"
+    source_ref: "universo-medio/docs/research/2026-12-27-metropolis-documentation-methodology/prompt.md"
     notes: ""
   - canonical_id: omsk:programme:vselennaya
     name: "Вселенная (проект территориального развития)"

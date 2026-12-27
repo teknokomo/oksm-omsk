@@ -1,4 +1,4 @@
-"""Тесты репозитория OKSM-OMSK: профиль OMSK-MEA, реализация omsk-meta-core и исследования."""
+"""Тесты репозитория OKSM-OMSK: профиль OMSK-MEA и реализация omsk-meta-core."""
 
 from __future__ import annotations
 
@@ -14,7 +14,6 @@ ROOT = Path(__file__).resolve().parent.parent
 OKSM = ROOT.parent / "oksm"
 PROFILE = ROOT / "profiles" / "omsk"
 CORE = ROOT / "omsk-meta-core"
-RESEARCH = ROOT / "research" / "2026-12-27-metropolis-documentation-methodology"
 
 
 @unittest.skipUnless(OKSM.is_dir(), "репозиторий стандарта OKSM не развёрнут рядом (../oksm)")
@@ -38,17 +37,10 @@ class OksmOmskTests(unittest.TestCase):
             CORE / "ontology" / "omsk_core.yaml",
             CORE / "decisions" / "ADR-0001-initial-scope.md",
             CORE / "tests" / "test_core.py",
-            RESEARCH / "prompt.md",
-            RESEARCH / "README.md",
-            RESEARCH / "synthesis.md",
-            RESEARCH / "gemini-report.md",
-            RESEARCH / "gemini-sources.json",
-            RESEARCH / "chatgpt-report.md",
-            RESEARCH / "chatgpt-sources.json",
-            RESEARCH / "chatgpt-search-sources.json",
         ]
         for p in paths:
             self.assertTrue(p.exists(), p)
+        self.assertFalse((ROOT / "research").exists(), "research materials must live outside the standard repository")
 
     def test_profile_content(self):
         profile = yaml.safe_load((PROFILE / "profile.yaml").read_text(encoding="utf-8"))
@@ -92,37 +84,6 @@ class OksmOmskTests(unittest.TestCase):
         )
         self.assertEqual(proc.returncode, 0, proc.stderr + proc.stdout)
         self.assertIn("OK all", proc.stdout)
-
-    def test_research_reports_and_sources(self):
-        readme = (RESEARCH / "README.md").read_text(encoding="utf-8")
-        self.assertIn("deleted_chats", readme)
-        self.assertIn("39c86b04c1f06c35", readme)
-        self.assertIn("6b303c07-9370-83ed-9c60-badd6ad399e9", readme)
-        self.assertIn("synthesis.md", readme)
-
-        gem = (RESEARCH / "gemini-report.md").read_text(encoding="utf-8")
-        self.assertGreater(len(gem), 60000)
-        self.assertIn("Методология", gem)
-        self.assertNotIn("\ufffd", gem)
-        gem_sources = json.loads((RESEARCH / "gemini-sources.json").read_text(encoding="utf-8"))
-        self.assertEqual(len(gem_sources), 205)
-
-        cg = (RESEARCH / "chatgpt-report.md").read_text(encoding="utf-8")
-        self.assertGreater(len(cg), 50000)
-        self.assertTrue(cg.startswith("# Методология профессионального описания мегаполиса"))
-        self.assertNotIn("\ufffd", cg)
-        self.assertIn("OMSK-MEA", cg)
-        cg_sources = json.loads((RESEARCH / "chatgpt-sources.json").read_text(encoding="utf-8"))
-        self.assertEqual(len(cg_sources), 54)
-        numbers = sorted(n for s in cg_sources for n in s["numbers"])
-        self.assertEqual(numbers, list(range(1, 71)))
-        search = json.loads((RESEARCH / "chatgpt-search-sources.json").read_text(encoding="utf-8"))
-        self.assertEqual(len(search["searches"]), 224)
-        self.assertEqual(len(search["result_groups"]), 62)
-
-        synthesis = (RESEARCH / "synthesis.md").read_text(encoding="utf-8")
-        for needle in ("OMSK-MEA", "OKSM", "L0–L6", "LadybugDB", "КСИ", "ПДн", "90"):
-            self.assertIn(needle, synthesis, needle)
 
 
 if __name__ == "__main__":

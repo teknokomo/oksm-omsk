@@ -46,4 +46,4 @@
 
 ## Основание
 
-Исследования 27.12.2026: [`research/2026-12-27-metropolis-documentation-methodology/`](../../research/2026-12-27-metropolis-documentation-methodology/README.md), синтез — `synthesis.md`. Универсальное ядро стандарта — [`teknokomo/oksm`](https://github.com/teknokomo/oksm).
+Исследования 27.12.2026 хранятся вне репозитория (в рабочем пространстве Universe Medio: `docs/research/2026-12-27-metropolis-documentation-methodology/`, синтез — `synthesis.md`). Универсальное ядро стандарта — [`teknokomo/oksm`](https://github.com/teknokomo/oksm).
