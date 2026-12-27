@@ -9,6 +9,7 @@ This repository contains the Omsk-specific work on the **OKSM / ОКСМ** stand
 - **`profiles/omsk/`** — **OMSK-MEA** profile of OKSM: Omsk and Omsk Oblast, 20 renovation directions, Russian regulatory layer, pilot slices, Kiberplan/Universo Platformo links.
 - **`omsk-meta-core/`** — reference implementation of the metaproject «Омск — столица мира» (skeleton v0.1.0): 20 directions, programme registry, standards/organisations registries, ontology profile, ADRs.
 - **`research/2026-12-27-metropolis-documentation-methodology/`** — Gemini/ChatGPT deep research, synthesis and sources that founded OKSM and OMSK-MEA.
+- **`research/2026-12-27-suzdal-interpretation-network/`** — source corpus, video transcripts, concept documentation of the Suzdal Interpretation Network, and Gemini/ChatGPT synthesis on a possible interpretation layer for OMSK-MEA (without changing the OKSM core).
 
 The universal, territory-agnostic core of the standard lives separately in [`teknokomo/oksm`](https://github.com/teknokomo/oksm) (local sibling checkout: `../oksm/`). Rule: **Omsk-specific content never enters the universal core**; it lives here and references the core.
 
@@ -47,5 +48,6 @@ python3 -m unittest discover -s tests -v
 - OMSK-MEA profile: [`profiles/omsk/README.md`](profiles/omsk/README.md)
 - Reference implementation: [`omsk-meta-core/README.md`](omsk-meta-core/README.md)
 - Research basis: [`research/2026-12-27-metropolis-documentation-methodology/README.md`](research/2026-12-27-metropolis-documentation-methodology/README.md)
+- Suzdal Interpretation Network research and interpretation-layer synthesis: [`research/2026-12-27-suzdal-interpretation-network/README.md`](research/2026-12-27-suzdal-interpretation-network/README.md)
 - Repository agent rules: [`AGENTS.md`](AGENTS.md)
 - Russian README: [`README.ru.md`](README.ru.md)
